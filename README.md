@@ -4,6 +4,24 @@
 
 This independent business analytics project evaluates retail financial performance using Microsoft Excel. The objective is to identify profitability challenges, examine business performance across multiple dimensions, and develop data driven managerial recommendations.
 
+## Executive Dashboard
+
+![Executive Dashboard](Executive%20Dashboard.png)
+
+## Supporting Analysis
+
+### Product Category Analysis
+
+![Product Analysis](Product%20Analysis.png)
+
+### Discount & Pricing Strategy Analysis
+
+![Discount Analysis](Discount%20Analysis.png)
+
+### Workbook Validation
+
+![Validation Results](Validation.png)
+
 ## Dataset
 
 - **Source:** [Tableau Sample Superstore](https://public.tableau.com/app/learn/sample-data)
